@@ -1,0 +1,15 @@
+@media screen and (max-width: 1023px) {
+    .navbar-menu {
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition:
+            max-height 200ms ease,
+            opacity 200ms ease;
+
+        &.is-open {
+            max-height: 100vh;
+            opacity: 1;
+        }
+    }
+}
